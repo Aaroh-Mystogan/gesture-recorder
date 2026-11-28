@@ -6,7 +6,8 @@
 // it: https://<you>.github.io/<repo>/?k=YOURCODE - the page remembers it in the browser, or the
 // participant can type it on the last screen.
 
-export const WEB_APP_URL = (typeof window !== "undefined" && window.__GR_CLOUD_URL) || "";   // https://script.google.com/macros/s/.../exec
+export const WEB_APP_URL = (typeof window !== "undefined" && window.__GR_CLOUD_URL) ||
+  "https://script.google.com/macros/s/AKfycbwMgOI9w0PPZGe1OXxLXz2JGVUIdxHzOh57_0Wv44hHQzB93LgSd3w015xmLTyJegWjPg/exec";
 export const CLOUD_ENABLED = /^https:\/\/|^http:\/\/(127\.0\.0\.1|localhost)[:/]/.test(WEB_APP_URL);   // localhost: tests
 
 const CHUNK = (typeof window !== "undefined" && window.__GR_CHUNK) || 5 * 1024 * 1024;   // multiple of 256 KiB (Drive)
